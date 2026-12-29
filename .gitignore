@@ -1,0 +1,91 @@
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# ==========================================
+# JAVA / MAVEN
+# ==========================================
+
+**/target/
+*.class
+
+# ==========================================
+# IDE CONFIGURATION
+# ==========================================
+
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# ==========================================
+# LOGS
+# ==========================================
+
+*.log
+logs/
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+BankFlow-Backups
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Maven build output
+target/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+*.iml
+
+# Private signing keys
+*.jks
+*.keystore
+key.properties
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Maven build output
+target/
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+*.iml
+
+# Private signing keys
+*.jks
+*.keystore
+key.properties
